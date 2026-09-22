@@ -1,0 +1,4 @@
+[submodule "references/extracted/reference-app/code"]
+	path = references/extracted/reference-app/code
+	url = https://github.com/greenman9909-cmd/reference-app-frontend.git
+	branch = main
